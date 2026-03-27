@@ -1,0 +1,13 @@
+.btn-rose {
+  background-color: #E8A0BF; /* Rose poudré */
+  color: white;
+  padding: 15px 30px;
+  border-radius: 50px;
+  display: inline-block;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-rose:hover {
+  background-color: #BA90C6; /* Devient plus violet au survol */
+}
